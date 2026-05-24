@@ -25,196 +25,154 @@ interface Station {
 }
 
 const stations: Station[] = [
-  // ============ SANTA CATARINA ============
+  // ============ NACIONAIS ============
   {
     id: 1,
-    name: 'Rádio Jaraguá',
-    city: 'Jaraguá do Sul',
-    stream: 'https://stream.radiojaragua.com.br:8000/stream',
-    icon: '📻',
-  },
-  {
-    id: 2,
-    name: '105 FM',
-    city: 'Jaraguá do Sul',
-    stream: 'http://67.23.242.170:9084/stream',
-    icon: '🎵',
-  },
-  {
-    id: 3,
-    name: 'Studio FM 99.1',
-    city: 'Jaraguá do Sul',
-    stream: 'http://paineldj4.com.br:10234/stream?type=.mp3',
-    icon: '🎙️',
-  },
-  {
-    id: 4,
-    name: 'Super Nova 101.9 FM',
-    city: 'Jaraguá do Sul',
-    stream: 'http://67.23.242.170:8049/',
-    icon: '🌟',
-  },
-  {
-    id: 5,
-    name: 'Rádio Clube',
-    city: 'Blumenau',
-    stream: 'https://stream.radioclube.com.br:8000/stream',
-    icon: '🎧',
-  },
-  {
-    id: 6,
-    name: 'Rádio Sentinela 1460 AM',
-    city: 'Santa Catarina',
-    stream: 'http://paineldj5.com.br:9225/stream?type=.mp3',
-    icon: '📡',
-  },
-  {
-    id: 7,
-    name: 'Super Condá 610 AM',
-    city: 'Chapecó',
-    stream: 'http://rtmp.cdn.upx.net.br/3b6b_2/myStream.sdp/playlist.m3u8',
-    icon: '🔊',
-  },
-  {
-    id: 8,
-    name: 'Oeste Capital 93.3',
-    city: 'Chapecó',
-    stream: 'http://rtmp.cdn.upx.net.br/3b6b_1/myStream.sdp/playlist.m3u8',
-    icon: '🏙️',
-  },
-  {
-    id: 9,
-    name: 'Super Difusora 960 AM',
-    city: 'Xanxerê',
-    stream: 'http://radioweb.audiosul.com:8305/',
-    icon: '📻',
-  },
-  {
-    id: 10,
-    name: 'Rádio Videira 88.5 FM',
-    city: 'Videira',
-    stream: 'https://stream.videirafm.com.br:8000/stream',
-    icon: '🎵',
-  },
-  {
-    id: 11,
-    name: 'Rádio Viola',
-    city: 'Sertanejo Raiz',
-    stream: 'https://stream.radioviola.com.br:8000/stream',
-    icon: '🪕',
-  },
-  // ============ NACIONAIS (GARANTIDAS) ============
-  {
-    id: 12,
-    name: 'Jovem Pan',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/JP_SP_FMAAC.aac',
-    icon: '🎤',
-  },
-  {
-    id: 13,
-    name: 'Band FM',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC.aac',
-    icon: '🎶',
-  },
-  {
-    id: 14,
     name: 'Mix FM',
     city: 'São Paulo',
     stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac',
     icon: '🎧',
   },
   {
-    id: 15,
-    name: 'Transamérica',
+    id: 2,
+    name: 'Band FM',
     city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RT_TRANSAMERICA_SPAAC.aac',
-    icon: '🎸',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC.aac',
+    icon: '🎶',
   },
   {
-    id: 16,
-    name: 'Kiss FM',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/KISSFM_SPAAC.aac',
-    icon: '💋',
-  },
-  {
-    id: 17,
-    name: 'Alpha FM',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAFM_SPAAC.aac',
-    icon: '🌙',
-  },
-  {
-    id: 18,
+    id: 3,
     name: 'Nativa FM',
     city: 'São Paulo',
     stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.aac',
     icon: '🌿',
   },
+  // ============ SOMAFM (ELECTRONIC/AMBIENT) ============
+  {
+    id: 4,
+    name: 'Beat Blender',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/beatblender-128-mp3',
+    icon: '🎧',
+  },
+  {
+    id: 5,
+    name: 'Groove Salad',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/groovesalad-128-aac',
+    icon: '🥗',
+  },
+  {
+    id: 6,
+    name: 'Drone Zone',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/dronezone-128-aac',
+    icon: '🛸',
+  },
+  {
+    id: 7,
+    name: 'Lush',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/lush-128-aac',
+    icon: '💫',
+  },
+  {
+    id: 8,
+    name: 'Deep Space One',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/deepspaceone-128-aac',
+    icon: '🚀',
+  },
+  {
+    id: 9,
+    name: 'DEF CON Radio',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/defcon-128-mp3',
+    icon: '💻',
+  },
+  {
+    id: 10,
+    name: 'PopTron',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/poptron-128-mp3',
+    icon: '⚡',
+  },
+  {
+    id: 11,
+    name: 'Sonic Universe',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/sonicuniverse-192-mp3',
+    icon: '🎷',
+  },
+  {
+    id: 12,
+    name: 'Folk Forward',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/folkfwd-64-aac',
+    icon: '🎸',
+  },
+  {
+    id: 13,
+    name: 'Suburbs of Goa',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/suburbsofgoa-128-aac',
+    icon: '🌏',
+  },
+  {
+    id: 14,
+    name: 'The Trip',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/thetrip-128-mp3',
+    icon: '🎛️',
+  },
+  {
+    id: 15,
+    name: 'Digitalis',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/digitalis-128-aac',
+    icon: '🎹',
+  },
+  {
+    id: 16,
+    name: 'Illinois Street Lounge',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/illstreet-128-aac',
+    icon: '🍸',
+  },
+  {
+    id: 17,
+    name: 'Mission Control',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/missioncontrol-128-mp3',
+    icon: '🛰️',
+  },
+  {
+    id: 18,
+    name: 'Dub Step Beyond',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/dubstep-256-mp3',
+    icon: '🔊',
+  },
   {
     id: 19,
-    name: 'Gazeta FM',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/GAZETA_FMAAC.aac',
-    icon: '📻',
+    name: 'SF 10-33',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/sf1033-128-mp3',
+    icon: '🚔',
   },
   {
     id: 20,
-    name: 'CBN',
-    city: 'São Paulo',
-    stream: 'https://medias.cbn.com.br/cbn',
-    icon: '📰',
+    name: 'Earwaves',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/earwaves-128-aac',
+    icon: '🎼',
   },
   {
     id: 21,
-    name: 'Band News FM',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWS_FMAAC.aac',
-    icon: '📡',
-  },
-  {
-    id: 22,
-    name: 'Metropolitana FM',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/METROPOLITANA_FMAAC.aac',
-    icon: '🏙️',
-  },
-  {
-    id: 23,
-    name: '89 FM',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/89FMAAC.aac',
-    icon: '🎵',
-  },
-  {
-    id: 24,
-    name: 'Nova Brasil FM',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac',
-    icon: '🇧🇷',
-  },
-  {
-    id: 25,
-    name: 'Antena 1',
-    city: 'São Paulo',
-    stream: 'https://antena1.newradio.it/stream',
-    icon: '📻',
-  },
-  {
-    id: 26,
-    name: 'Rádio Disney',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RADIODISNEY_SPAAC.aac',
-    icon: '🏰',
-  },
-  {
-    id: 27,
-    name: 'Rádio Globo',
-    city: 'São Paulo',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOGLOBO_SPAAC.aac',
-    icon: '🌎',
+    name: 'Doomed',
+    city: 'SomaFM',
+    stream: 'http://ice1.somafm.com/doomed-128-mp3',
+    icon: '🌑',
   },
 ]
 
@@ -262,7 +220,6 @@ function Equalizer({ isPlaying }: { isPlaying: boolean }) {
 // COMPONENTE PRINCIPAL - RÁDIO ONLINE SC
 // =============================================
 export default function Home() {
-  // Estado do player
   const [currentStation, setCurrentStation] = useState<Station>(stations[0])
   const [isPlaying, setIsPlaying] = useState(false)
   const [volume, setVolume] = useState(getInitialVolume)
@@ -270,27 +227,18 @@ export default function Home() {
   const [hasError, setHasError] = useState(false)
   const [isLoading, setIsLoading] = useState(false)
 
-  // Referências
   const audioRef = useRef<HTMLAudioElement | null>(null)
   const isPlayingRef = useRef(false)
 
-  // Mantém a ref sincronizada com o estado
   useEffect(() => {
     isPlayingRef.current = isPlaying
   }, [isPlaying])
 
-  // =============================================
-  // Salvar volume no localStorage quando mudar
-  // =============================================
   useEffect(() => {
     localStorage.setItem('radio-volume', volume.toString())
   }, [volume])
 
-  // =============================================
-  // Configurar o elemento de áudio quando a estação muda
-  // =============================================
   useEffect(() => {
-    // Limpar áudio anterior
     if (audioRef.current) {
       audioRef.current.pause()
       audioRef.current.removeAttribute('src')
@@ -303,7 +251,6 @@ export default function Home() {
     audio.preload = 'none'
     audioRef.current = audio
 
-    // Eventos do áudio
     const onCanPlay = () => {
       setIsLoading(false)
       setHasError(false)
@@ -330,11 +277,9 @@ export default function Home() {
     audio.addEventListener('waiting', onWaiting)
     audio.addEventListener('playing', onPlaying)
 
-    // Carregar o stream
     audio.src = currentStation.stream
     audio.load()
 
-    // Se já estava tocando, inicia a nova estação automaticamente
     if (isPlayingRef.current) {
       audio.play().catch(() => {
         setHasError(true)
@@ -355,18 +300,12 @@ export default function Home() {
     }
   }, [currentStation])
 
-  // =============================================
-  // Atualizar volume em tempo real no elemento de áudio
-  // =============================================
   useEffect(() => {
     if (audioRef.current) {
       audioRef.current.volume = isMuted ? 0 : volume / 100
     }
   }, [volume, isMuted])
 
-  // =============================================
-  // Toggle Play/Pause
-  // =============================================
   const togglePlay = useCallback(() => {
     const audio = audioRef.current
     if (!audio) return
@@ -389,9 +328,6 @@ export default function Home() {
     }
   }, [])
 
-  // =============================================
-  // Trocar estação
-  // =============================================
   const switchStation = useCallback(
     (station: Station) => {
       if (station.id === currentStation.id) {
@@ -399,12 +335,10 @@ export default function Home() {
         return
       }
 
-      // Para a atual
       if (audioRef.current) {
         audioRef.current.pause()
       }
 
-      // Inicia a nova
       setCurrentStation(station)
       setIsPlaying(true)
       setHasError(false)
@@ -413,21 +347,12 @@ export default function Home() {
     [currentStation, togglePlay]
   )
 
-  // =============================================
-  // Toggle Mute
-  // =============================================
   const toggleMute = useCallback(() => {
     setIsMuted((prev) => !prev)
   }, [])
 
-  // =============================================
-  // RENDERIZAÇÃO
-  // =============================================
   return (
     <div className="min-h-screen flex flex-col bg-gradient-to-b from-[#0a0a0a] via-[#0f0820] to-[#1a0a2e] text-white">
-      {/* ============================================= */}
-      {/* HEADER */}
-      {/* ============================================= */}
       <header className="pt-8 pb-4 px-4 text-center">
         <div className="flex items-center justify-center gap-3 mb-2">
           <Radio className="w-8 h-8 text-purple-400" />
@@ -436,122 +361,59 @@ export default function Home() {
           </h1>
         </div>
         <p className="text-gray-400 text-sm sm:text-base">
-          As melhores rádios de Santa Catarina e do Brasil ao vivo 📻
+          Mix FM, Band FM, Nativa FM e SomaFM 📻
         </p>
       </header>
 
-      {/* ============================================= */}
-      {/* CONTEÚDO PRINCIPAL */}
-      {/* ============================================= */}
       <main className="flex-1 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto w-full">
-        {/* ============================================= */}
-        {/* PLAYER PRINCIPAL */}
-        {/* ============================================= */}
         <section className="mb-10 mt-4">
           <div className="glass-card rounded-2xl p-6 sm:p-8 relative overflow-hidden">
-            {/* Efeito de brilho no fundo */}
             <div className="absolute inset-0 bg-gradient-to-br from-purple-600/10 via-pink-600/5 to-amber-600/10 pointer-events-none" />
-
             <div className="relative z-10">
-              {/* Indicador AO VIVO */}
               <div className="flex items-center justify-center gap-2 mb-4">
                 <span className="live-dot" />
-                <span className="text-red-500 font-bold text-sm tracking-widest uppercase animate-pulse">
-                  AO VIVO
-                </span>
+                <span className="text-red-500 font-bold text-sm tracking-widest uppercase animate-pulse">AO VIVO</span>
               </div>
-
-              {/* Nome da rádio atual */}
               <div className="text-center mb-2">
                 <div className="flex items-center justify-center gap-2 mb-1">
                   <Music className="w-5 h-5 text-purple-400" />
-                  <h2 className="text-2xl sm:text-3xl font-bold text-white">
-                    {currentStation.name}
-                  </h2>
+                  <h2 className="text-2xl sm:text-3xl font-bold text-white">{currentStation.name}</h2>
                 </div>
                 <div className="flex items-center justify-center gap-1 text-gray-400">
                   <MapPin className="w-4 h-4" />
                   <span className="text-sm">{currentStation.city}</span>
                 </div>
               </div>
-
-              {/* Equalizador visual */}
-              <div className="my-6">
-                <Equalizer isPlaying={isPlaying} />
-              </div>
-
-              {/* Mensagem de erro */}
+              <div className="my-6"><Equalizer isPlaying={isPlaying} /></div>
               {hasError && (
                 <div className="flex items-center justify-center gap-2 mb-4 text-red-400">
                   <AlertCircle className="w-4 h-4" />
-                  <span className="text-sm">
-                    Estação indisponível. Tente novamente.
-                  </span>
+                  <span className="text-sm">Estação indisponível. Tente novamente.</span>
                 </div>
               )}
-
-              {/* Loading */}
               {isLoading && !hasError && (
                 <div className="flex items-center justify-center gap-2 mb-4 text-purple-300">
                   <div className="w-4 h-4 border-2 border-purple-400 border-t-transparent rounded-full animate-spin" />
                   <span className="text-sm">Conectando...</span>
                 </div>
               )}
-
-              {/* Botão Play/Pause */}
               <div className="flex justify-center mb-6">
-                <button
-                  onClick={togglePlay}
-                  className="play-button group relative w-20 h-20 rounded-full bg-gradient-to-br from-purple-600 to-pink-600 flex items-center justify-center shadow-lg shadow-purple-600/30 hover:shadow-purple-600/50 transition-all duration-300 hover:scale-105 active:scale-95"
-                  aria-label={isPlaying ? 'Pausar' : 'Reproduzir'}
-                >
-                  {/* Anel pulsante */}
-                  {isPlaying && (
-                    <span className="absolute inset-0 rounded-full border-2 border-purple-400 animate-ping opacity-30" />
-                  )}
-                  {isPlaying ? (
-                    <Pause className="w-8 h-8 text-white fill-white" />
-                  ) : (
-                    <Play className="w-8 h-8 text-white fill-white ml-1" />
-                  )}
+                <button onClick={togglePlay} className="play-button group relative w-20 h-20 rounded-full bg-gradient-to-br from-purple-600 to-pink-600 flex items-center justify-center shadow-lg shadow-purple-600/30 hover:shadow-purple-600/50 transition-all duration-300 hover:scale-105 active:scale-95">
+                  {isPlaying && <span className="absolute inset-0 rounded-full border-2 border-purple-400 animate-ping opacity-30" />}
+                  {isPlaying ? <Pause className="w-8 h-8 text-white fill-white" /> : <Play className="w-8 h-8 text-white fill-white ml-1" />}
                 </button>
               </div>
-
-              {/* Controle de Volume */}
               <div className="flex items-center gap-3 max-w-xs mx-auto">
-                <button
-                  onClick={toggleMute}
-                  className="text-gray-400 hover:text-white transition-colors"
-                  aria-label={isMuted ? 'Ativar som' : 'Silenciar'}
-                >
-                  {isMuted || volume === 0 ? (
-                    <VolumeX className="w-5 h-5" />
-                  ) : (
-                    <Volume2 className="w-5 h-5" />
-                  )}
+                <button onClick={toggleMute} className="text-gray-400 hover:text-white transition-colors">
+                  {isMuted || volume === 0 ? <VolumeX className="w-5 h-5" /> : <Volume2 className="w-5 h-5" />}
                 </button>
-                <Slider
-                  value={[isMuted ? 0 : volume]}
-                  min={0}
-                  max={100}
-                  step={1}
-                  onValueChange={(val) => {
-                    setVolume(val[0])
-                    if (val[0] > 0) setIsMuted(false)
-                  }}
-                  className="flex-1 cursor-pointer [&_[data-slot=slider-track]]:bg-white/10 [&_[data-slot=slider-range]]:bg-gradient-to-r [&_[data-slot=slider-range]]:from-purple-500 [&_[data-slot=slider-range]]:to-pink-500 [&_[data-slot=slider-thumb]]:bg-white [&_[data-slot=slider-thumb]]:border-purple-400 [&_[data-slot=slider-thumb]]:w-4 [&_[data-slot=slider-thumb]]:h-4"
-                />
-                <span className="text-xs text-gray-400 w-8 text-right">
-                  {isMuted ? '0' : volume}%
-                </span>
+                <Slider value={[isMuted ? 0 : volume]} min={0} max={100} step={1} onValueChange={(val) => { setVolume(val[0]); if (val[0] > 0) setIsMuted(false) }} className="flex-1 cursor-pointer [&_[data-slot=slider-track]]:bg-white/10 [&_[data-slot=slider-range]]:bg-gradient-to-r [&_[data-slot=slider-range]]:from-purple-500 [&_[data-slot=slider-range]]:to-pink-500 [&_[data-slot=slider-thumb]]:bg-white [&_[data-slot=slider-thumb]]:border-purple-400 [&_[data-slot=slider-thumb]]:w-4 [&_[data-slot=slider-thumb]]:h-4" />
+                <span className="text-xs text-gray-400 w-8 text-right">{isMuted ? '0' : volume}%</span>
               </div>
             </div>
           </div>
         </section>
 
-        {/* ============================================= */}
-        {/* GRID DE ESTAÇÕES */}
-        {/* ============================================= */}
         <section className="mb-10">
           <h3 className="text-xl font-semibold text-gray-200 mb-4 flex items-center gap-2">
             <Radio className="w-5 h-5 text-purple-400" />
@@ -561,17 +423,7 @@ export default function Home() {
             {stations.map((station) => {
               const isActive = station.id === currentStation.id
               return (
-                <button
-                  key={station.id}
-                  onClick={() => switchStation(station)}
-                  className={`station-card group rounded-xl p-4 sm:p-5 text-left transition-all duration-300 hover:scale-[1.03] active:scale-[0.98] ${
-                    isActive
-                      ? 'active-station ring-2 ring-purple-500 shadow-lg shadow-purple-500/20'
-                      : 'glass-card hover:ring-1 hover:ring-purple-500/30'
-                  }`}
-                  aria-label={`Ouvir ${station.name}`}
-                >
-                  {/* Ícone e indicador */}
+                <button key={station.id} onClick={() => switchStation(station)} className={`station-card group rounded-xl p-4 sm:p-5 text-left transition-all duration-300 hover:scale-[1.03] active:scale-[0.98] ${isActive ? 'active-station ring-2 ring-purple-500 shadow-lg shadow-purple-500/20' : 'glass-card hover:ring-1 hover:ring-purple-500/30'}`}>
                   <div className="flex items-start justify-between mb-3">
                     <span className="text-2xl sm:text-3xl">{station.icon}</span>
                     {isActive && isPlaying && (
@@ -581,34 +433,11 @@ export default function Home() {
                         <span className="mini-eq-bar w-[2px] bg-amber-400 rounded-full" style={{ animationDelay: '0.3s' }} />
                       </div>
                     )}
-                    {isActive && !isPlaying && (
-                      <span className="w-2 h-2 rounded-full bg-gray-500" />
-                    )}
                   </div>
-
-                  {/* Nome da rádio */}
-                  <h4
-                    className={`font-semibold text-sm sm:text-base mb-1 truncate ${
-                      isActive ? 'text-purple-300' : 'text-white'
-                    }`}
-                  >
-                    {station.name}
-                  </h4>
-
-                  {/* Cidade */}
+                  <h4 className={`font-semibold text-sm sm:text-base mb-1 truncate ${isActive ? 'text-purple-300' : 'text-white'}`}>{station.name}</h4>
                   <div className="flex items-center gap-1">
-                    <MapPin
-                      className={`w-3 h-3 ${
-                        isActive ? 'text-purple-400' : 'text-gray-500'
-                      }`}
-                    />
-                    <span
-                      className={`text-xs truncate ${
-                        isActive ? 'text-purple-300' : 'text-gray-500'
-                      }`}
-                    >
-                      {station.city}
-                    </span>
+                    <MapPin className={`w-3 h-3 ${isActive ? 'text-purple-400' : 'text-gray-500'}`} />
+                    <span className={`text-xs truncate ${isActive ? 'text-purple-300' : 'text-gray-500'}`}>{station.city}</span>
                   </div>
                 </button>
               )
@@ -617,14 +446,9 @@ export default function Home() {
         </section>
       </main>
 
-      {/* ============================================= */}
-      {/* FOOTER */}
-      {/* ============================================= */}
       <footer className="py-6 text-center text-gray-500 text-sm mt-auto">
-        <p>
-          Criado por Francisco Curina 🚀
-        </p>
+        <p>Criado por Francisco Curina 🚀</p>
       </footer>
     </div>
   )
-                                         }
+          }
