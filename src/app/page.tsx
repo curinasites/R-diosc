@@ -14,7 +14,7 @@ import {
 } from 'lucide-react'
 
 // =============================================
-// DADOS DAS ESTAÇÕES DE SANTA CATARINA
+// DADOS DAS ESTAÇÕES
 // =============================================
 interface Station {
   id: number
@@ -25,6 +25,7 @@ interface Station {
 }
 
 const stations: Station[] = [
+  // ============ SANTA CATARINA ============
   {
     id: 1,
     name: 'Rádio Jaraguá',
@@ -55,31 +56,88 @@ const stations: Station[] = [
   },
   {
     id: 5,
-    name: 'Atlântida SC',
-    city: 'Florianópolis',
-    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ATLANTIDA_SCAAC.aac',
-    icon: '🌊',
-  },
-  {
-    id: 6,
     name: 'Rádio Viola',
     city: 'Sertanejo Raiz',
     stream: 'https://stream.radioviola.com.br:8000/stream',
     icon: '🪕',
   },
   {
-    id: 7,
+    id: 6,
     name: 'Rádio Massa',
     city: 'Joinville',
     stream: 'https://stream.radiomassa.com.br:8000/stream',
     icon: '🔊',
   },
   {
-    id: 8,
+    id: 7,
     name: 'Rádio Univali',
     city: 'Itajaí',
     stream: 'https://stream.univali.br:8000/stream',
     icon: '🎓',
+  },
+  // ============ NACIONAIS (GARANTIDAS) ============
+  {
+    id: 8,
+    name: 'Jovem Pan',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/JP_SP_FMAAC.aac',
+    icon: '🎤',
+  },
+  {
+    id: 9,
+    name: 'Band FM',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC.aac',
+    icon: '🎶',
+  },
+  {
+    id: 10,
+    name: 'Mix FM',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac',
+    icon: '🎧',
+  },
+  {
+    id: 11,
+    name: 'Transamérica',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RT_TRANSAMERICA_SPAAC.aac',
+    icon: '🎸',
+  },
+  {
+    id: 12,
+    name: 'Kiss FM',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/KISSFM_SPAAC.aac',
+    icon: '💋',
+  },
+  {
+    id: 13,
+    name: 'Alpha FM',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAFM_SPAAC.aac',
+    icon: '🌙',
+  },
+  {
+    id: 14,
+    name: 'Nativa FM',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.aac',
+    icon: '🌿',
+  },
+  {
+    id: 15,
+    name: 'Gazeta FM',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/GAZETA_FMAAC.aac',
+    icon: '📻',
+  },
+  {
+    id: 16,
+    name: 'CBN',
+    city: 'São Paulo',
+    stream: 'https://medias.cbn.com.br/cbn',
+    icon: '📰',
   },
 ]
 
@@ -127,7 +185,7 @@ function Equalizer({ isPlaying }: { isPlaying: boolean }) {
 // COMPONENTE PRINCIPAL - RÁDIO ONLINE SC
 // =============================================
 export default function Home() {
-  // Estado do player — volume inicializado via lazy initializer (sem setState em effect)
+  // Estado do player
   const [currentStation, setCurrentStation] = useState<Station>(stations[0])
   const [isPlaying, setIsPlaying] = useState(false)
   const [volume, setVolume] = useState(getInitialVolume)
@@ -168,7 +226,7 @@ export default function Home() {
     audio.preload = 'none'
     audioRef.current = audio
 
-    // Eventos do áudio — setState dentro de callbacks é permitido
+    // Eventos do áudio
     const onCanPlay = () => {
       setIsLoading(false)
       setHasError(false)
@@ -218,7 +276,6 @@ export default function Home() {
       audio.removeAttribute('src')
       audio.load()
     }
-    // volume e isMuted são lidos via ref/audioRef, não precisam ser deps
   }, [currentStation])
 
   // =============================================
@@ -493,4 +550,4 @@ export default function Home() {
       </footer>
     </div>
   )
-}
+  }
