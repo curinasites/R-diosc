@@ -37,107 +37,184 @@ const stations: Station[] = [
     id: 2,
     name: '105 FM',
     city: 'Jaraguá do Sul',
-    stream: 'https://stream.105fm.com.br:8000/stream',
+    stream: 'http://67.23.242.170:9084/stream',
     icon: '🎵',
   },
   {
     id: 3,
-    name: 'Rádio Clube',
-    city: 'Blumenau',
-    stream: 'https://stream.radioclube.com.br:8000/stream',
+    name: 'Studio FM 99.1',
+    city: 'Jaraguá do Sul',
+    stream: 'http://paineldj4.com.br:10234/stream?type=.mp3',
     icon: '🎙️',
   },
   {
     id: 4,
-    name: 'CBN Floripa',
-    city: 'Florianópolis',
-    stream: 'https://medias.cbn.com.br/cbn-florianopolis',
-    icon: '📰',
+    name: 'Super Nova 101.9 FM',
+    city: 'Jaraguá do Sul',
+    stream: 'http://67.23.242.170:8049/',
+    icon: '🌟',
   },
   {
     id: 5,
+    name: 'Rádio Clube',
+    city: 'Blumenau',
+    stream: 'https://stream.radioclube.com.br:8000/stream',
+    icon: '🎧',
+  },
+  {
+    id: 6,
+    name: 'Rádio Sentinela 1460 AM',
+    city: 'Santa Catarina',
+    stream: 'http://paineldj5.com.br:9225/stream?type=.mp3',
+    icon: '📡',
+  },
+  {
+    id: 7,
+    name: 'Super Condá 610 AM',
+    city: 'Chapecó',
+    stream: 'http://rtmp.cdn.upx.net.br/3b6b_2/myStream.sdp/playlist.m3u8',
+    icon: '🔊',
+  },
+  {
+    id: 8,
+    name: 'Oeste Capital 93.3',
+    city: 'Chapecó',
+    stream: 'http://rtmp.cdn.upx.net.br/3b6b_1/myStream.sdp/playlist.m3u8',
+    icon: '🏙️',
+  },
+  {
+    id: 9,
+    name: 'Super Difusora 960 AM',
+    city: 'Xanxerê',
+    stream: 'http://radioweb.audiosul.com:8305/',
+    icon: '📻',
+  },
+  {
+    id: 10,
+    name: 'Rádio Videira 88.5 FM',
+    city: 'Videira',
+    stream: 'https://stream.videirafm.com.br:8000/stream',
+    icon: '🎵',
+  },
+  {
+    id: 11,
     name: 'Rádio Viola',
     city: 'Sertanejo Raiz',
     stream: 'https://stream.radioviola.com.br:8000/stream',
     icon: '🪕',
   },
-  {
-    id: 6,
-    name: 'Rádio Massa',
-    city: 'Joinville',
-    stream: 'https://stream.radiomassa.com.br:8000/stream',
-    icon: '🔊',
-  },
-  {
-    id: 7,
-    name: 'Rádio Univali',
-    city: 'Itajaí',
-    stream: 'https://stream.univali.br:8000/stream',
-    icon: '🎓',
-  },
   // ============ NACIONAIS (GARANTIDAS) ============
   {
-    id: 8,
+    id: 12,
     name: 'Jovem Pan',
     city: 'São Paulo',
     stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/JP_SP_FMAAC.aac',
     icon: '🎤',
   },
   {
-    id: 9,
+    id: 13,
     name: 'Band FM',
     city: 'São Paulo',
     stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC.aac',
     icon: '🎶',
   },
   {
-    id: 10,
+    id: 14,
     name: 'Mix FM',
     city: 'São Paulo',
     stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac',
     icon: '🎧',
   },
   {
-    id: 11,
+    id: 15,
     name: 'Transamérica',
     city: 'São Paulo',
     stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RT_TRANSAMERICA_SPAAC.aac',
     icon: '🎸',
   },
   {
-    id: 12,
+    id: 16,
     name: 'Kiss FM',
     city: 'São Paulo',
     stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/KISSFM_SPAAC.aac',
     icon: '💋',
   },
   {
-    id: 13,
+    id: 17,
     name: 'Alpha FM',
     city: 'São Paulo',
     stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAFM_SPAAC.aac',
     icon: '🌙',
   },
   {
-    id: 14,
+    id: 18,
     name: 'Nativa FM',
     city: 'São Paulo',
     stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.aac',
     icon: '🌿',
   },
   {
-    id: 15,
+    id: 19,
     name: 'Gazeta FM',
     city: 'São Paulo',
     stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/GAZETA_FMAAC.aac',
     icon: '📻',
   },
   {
-    id: 16,
+    id: 20,
     name: 'CBN',
     city: 'São Paulo',
     stream: 'https://medias.cbn.com.br/cbn',
     icon: '📰',
+  },
+  {
+    id: 21,
+    name: 'Band News FM',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWS_FMAAC.aac',
+    icon: '📡',
+  },
+  {
+    id: 22,
+    name: 'Metropolitana FM',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/METROPOLITANA_FMAAC.aac',
+    icon: '🏙️',
+  },
+  {
+    id: 23,
+    name: '89 FM',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/89FMAAC.aac',
+    icon: '🎵',
+  },
+  {
+    id: 24,
+    name: 'Nova Brasil FM',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac',
+    icon: '🇧🇷',
+  },
+  {
+    id: 25,
+    name: 'Antena 1',
+    city: 'São Paulo',
+    stream: 'https://antena1.newradio.it/stream',
+    icon: '📻',
+  },
+  {
+    id: 26,
+    name: 'Rádio Disney',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RADIODISNEY_SPAAC.aac',
+    icon: '🏰',
+  },
+  {
+    id: 27,
+    name: 'Rádio Globo',
+    city: 'São Paulo',
+    stream: 'https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOGLOBO_SPAAC.aac',
+    icon: '🌎',
   },
 ]
 
@@ -359,7 +436,7 @@ export default function Home() {
           </h1>
         </div>
         <p className="text-gray-400 text-sm sm:text-base">
-          As melhores rádios de Santa Catarina ao vivo 📻
+          As melhores rádios de Santa Catarina e do Brasil ao vivo 📻
         </p>
       </header>
 
@@ -550,4 +627,4 @@ export default function Home() {
       </footer>
     </div>
   )
-  }
+                                         }
